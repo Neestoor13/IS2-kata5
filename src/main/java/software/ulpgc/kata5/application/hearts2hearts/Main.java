@@ -1,17 +1,17 @@
-package software.ulpgc.kata5.application;
+package software.ulpgc.kata5.application.hearts2hearts;
 
+import software.ulpgc.kata5.application.*;
 import software.ulpgc.kata5.model.Movie;
 import software.ulpgc.kata5.tasks.HistogramBuilder;
 import software.ulpgc.kata5.viewmodel.Histogram;
 
 import java.io.File;
 import java.sql.Connection;
-import java.sql.Driver;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.util.stream.Stream;
 
-public class MainDb {
+public class Main {
     private static File database = new File("movies.db");
 
     static void main(String[] args) throws SQLException {

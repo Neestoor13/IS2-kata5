@@ -1,5 +1,8 @@
-package software.ulpgc.kata5.application;
+package software.ulpgc.kata5.application.redvelvet;
 
+import software.ulpgc.kata5.application.Deserializer;
+import software.ulpgc.kata5.application.MainFrame;
+import software.ulpgc.kata5.application.RemoteStore;
 import software.ulpgc.kata5.model.Movie;
 import software.ulpgc.kata5.tasks.HistogramBuilder;
 import software.ulpgc.kata5.viewmodel.Histogram;
