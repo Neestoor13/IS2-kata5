@@ -1,7 +1,7 @@
-package software.ulpgc.kata4.application;
+package software.ulpgc.kata5.application;
 
-import software.ulpgc.kata4.io.Store;
-import software.ulpgc.kata4.model.Movie;
+import software.ulpgc.kata5.io.Store;
+import software.ulpgc.kata5.model.Movie;
 
 import java.io.*;
 import java.net.URL;

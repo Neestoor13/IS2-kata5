@@ -1,6 +1,6 @@
-package software.ulpgc.kata4.io;
+package software.ulpgc.kata5.io;
 
-import software.ulpgc.kata4.model.Movie;
+import software.ulpgc.kata5.model.Movie;
 
 import java.util.stream.Stream;
 

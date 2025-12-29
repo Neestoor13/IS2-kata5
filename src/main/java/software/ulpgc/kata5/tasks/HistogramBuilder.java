@@ -1,7 +1,7 @@
-package software.ulpgc.kata4.tasks;
+package software.ulpgc.kata5.tasks;
 
-import software.ulpgc.kata4.model.Movie;
-import software.ulpgc.kata4.viewmodel.Histogram;
+import software.ulpgc.kata5.model.Movie;
+import software.ulpgc.kata5.viewmodel.Histogram;
 
 import java.util.HashMap;
 import java.util.Map;
