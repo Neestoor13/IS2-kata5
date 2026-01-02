@@ -19,8 +19,7 @@ public class Main {
             importFromRemoteIfRequiredWith(connection);
             Stream<Movie> movies = new DatabaseStore(connection).movies()
                     .filter(m -> m.year() > 1900)
-                    .filter(m -> m.year() < 2025)
-                    .limit(10_000);
+                    .filter(m -> m.year() < 2025);
             Histogram histogram = HistogramBuilder.with(movies)
                     .title("Movies per year")
                     .x("Year")
